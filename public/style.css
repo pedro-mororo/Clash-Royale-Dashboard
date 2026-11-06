@@ -1,0 +1,167 @@
+@font-face {
+    font-family: Magic;
+    src: url("fonte/Supercell-Magic\ Regular/Supercell-Magic\ Regular.ttf");
+}
+
+:root {
+    --cor-primaria: #f7ce00;      /* Amarelo Ouro Royale */
+    --cor-de-fundo: #0c1a66;      /* Azul Escuro Arena (Ajustado para melhor contraste) */
+    --cor-madeira: #522500;       /* Marrom Base do Card */
+    --cor-borda-card: #3a1900;    /* Sombra da madeira */
+    --fonte: #ffffff;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    min-height: 100vh;
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+
+    background: radial-gradient(circle, #1a2f9c 0%, var(--cor-de-fundo) 100%);
+    font-family: 'Magic', sans-serif;
+    text-shadow: 2px 2px 0px #000;
+}
+
+h1 {
+    color: var(--cor-primaria);
+    font-size: 2rem;
+    text-align: center;
+    margin: 0;
+    -webkit-text-stroke: 1.2px #000; 
+}
+
+#card {
+    background-color: var(--cor-madeira);
+    border: 6px solid var(--cor-primaria);
+    border-bottom: 12px solid var(--cor-primaria); 
+    border-radius: 20px;
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.5), inset 0px -8px 0px var(--cor-borda-card);
+    
+    width: 90%;
+    max-width: 650px; 
+    padding: 25px;
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.card-header {
+    text-align: center;
+    width: 100%;
+}
+
+.card-header .label {
+    color: #a3a3a3;
+    font-size: 0.8rem;
+    display: block;
+    margin-bottom: 5px;
+}
+
+#player-name {
+    color: var(--fonte);
+    font-size: 1.5rem;
+    word-break: break-word;
+}
+
+.container {
+    background-color: rgba(0, 0, 0, 0.4);
+    color: var(--fonte);
+    border-radius: 50px;
+    padding: 10px 25px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border: 2px solid #333;
+    font-size: 1.4rem;
+}
+
+#tagInput-container{
+    background-color: rgba(0, 0, 0, 0.4);
+    color: var(--fonte);
+    width: 80.2vh;
+    border-radius: 50px;
+    padding: 10px 25px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border: 2px solid #333;
+    font-size: 1.4rem;
+    font-family: Magic;
+}
+
+#tagInput-container img {
+    width: 24px; 
+    height: 24px;
+    object-fit: contain;
+}
+
+#tagInput-container input {
+    background: transparent;
+    border: none;
+    outline: none;
+    width: 100%;
+    color: var(--fonte);
+    font-size: 1.4rem;
+    font-family: Magic;
+}
+
+.icon {
+    font-size: 1.6rem;
+    text-shadow: none;
+}
+
+#trophies {
+    color: #ff9d00; 
+    font-size: 1.4rem;
+}
+
+#deck {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 8px;
+    margin-top: 10px;
+    background-color: rgba(0, 0, 0, 0.2);
+    padding: 10px;
+    border-radius: 12px;
+    min-height: 120px; 
+}
+
+.graphic-container {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 8px;
+    margin-top: 10px;
+    background-color: rgba(0, 0, 0, 0.2);
+    padding: 10px;
+    border-radius: 12px;
+    min-height: 120px; 
+}
+
+.deck-card {
+    width: 100%;           
+    overflow: hidden;   
+    display: flex;     
+}
+
+.deck-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;  
+    object-position: center;
+}
+
+@media (max-width: 400px) {
+    h1 { font-size: 1.5rem; }
+    #player-name { font-size: 1.2rem; }
+    #deck { grid-template-columns: repeat(2, 1fr); } 
+}

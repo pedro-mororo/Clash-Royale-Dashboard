@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Clash Royale</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    </script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Dashboard Clash Royale</h1>
+
+    <div id="tagInput-container">
+        <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" fill="currentColor" class="bi bi-search"
+            viewBox="0 0 16 16">
+            <path
+                d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0" />
+        </svg>
+        <input type="text" id="tagInput">
+        <button onclick="loadNewPlayer()">Buscar</button>
+    </div>
+
+    <div id="card">
+
+        <div class="card-header">
+            <span class="label">Jogador</span>
+            <div id="player-name">Carregando...</div>
+        </div>
+
+        <div class="container">
+            <span class="trophy-icon">🏆</span>
+            <div id="trophies">...</div>
+        </div>
+
+        <div class="container">
+            <span class="icon">V</span>
+            <div id="wins">...</div>
+        </div>
+
+        <div class="container">
+            <span class="icon">✅</span>
+            <div id="win-rate">...</div>
+        </div>
+
+        <div id="deck">
+
+        </div>
+
+        <div class="graphic-container">
+            <canvas id="trophies-over-time-graphic">
+
+            </canvas>
+        </div>
+    </div>
+
+    <script src="javaScript.js"></script>
+</body>
+
+</html>

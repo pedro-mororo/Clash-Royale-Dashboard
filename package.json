@@ -1,0 +1,26 @@
+{
+  "name": "clash-royale",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node --watch app.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Psicopato-R11/ML-Clash-Royale.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Psicopato-R11/ML-Clash-Royale/issues"
+  },
+  "homepage": "https://github.com/Psicopato-R11/ML-Clash-Royale#readme",
+  "dependencies": {
+    "express": "^5.3.0",
+    "fastify": "^5.12.7"
+  }
+}
