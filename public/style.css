@@ -53,6 +53,40 @@ h1 {
     gap: 20px;
 }
 
+#card-clan {
+    background-color: var(--cor-madeira);
+    border: 6px solid var(--cor-primaria);
+    border-bottom: 12px solid var(--cor-primaria); 
+    border-radius: 20px;
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.5), inset 0px -8px 0px var(--cor-borda-card);
+    
+    width: 90%;
+    max-width: 650px; 
+    padding: 25px;
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.clan-member{
+    background-color: var(--cor-madeira);
+    border: 6px solid var(--cor-primaria);
+    border-bottom: 12px solid var(--cor-primaria); 
+    border-radius: 20px;
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.5), inset 0px -8px 0px var(--cor-borda-card);
+    
+    width: 90%;
+    max-width: 650px; 
+    padding: 25px;
+    
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+}
+
 .card-header {
     text-align: center;
     width: 100%;
@@ -113,6 +147,17 @@ h1 {
     font-family: Magic;
 }
 
+#tagInput-container button{
+    background-color: rgb(0, 119, 255);
+    color: var(--fonte);
+    border-radius: 50px;
+    padding: 10px 25px;
+    display: flex;
+    gap: 12px;
+    border: 2px solid #333;
+    font-family: Magic;
+}
+
 .icon {
     font-size: 1.6rem;
     text-shadow: none;
@@ -148,6 +193,7 @@ h1 {
 }
 
 .deck-card {
+    aspect-ratio: 1 / 1.25;
     width: 100%;           
     overflow: hidden;   
     display: flex;     
@@ -156,7 +202,7 @@ h1 {
 .deck-card img {
     width: 100%;
     height: 100%;
-    object-fit: contain;  
+    object-fit: cover;  
     object-position: center;
 }
 
