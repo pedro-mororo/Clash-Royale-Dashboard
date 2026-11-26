@@ -88,7 +88,7 @@ async function LoadStats(){
     console.log('   SEU DECK ATUAL DE BATALHA:');
     
     player.currentDeck.forEach(carta => {
-        console.log(` - ${carta.name} (Nível ${carta.level + (15 - carta.maxLevel)})`);
+        console.log(` - ${carta.name} (Nível ${carta.level + (16 - carta.maxLevel)})`);
     });
     console.log('=========================================');
 }
